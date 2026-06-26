@@ -1,0 +1,11 @@
+reg_number,first_name,last_name,middle_name,date_of_birth,gender,department_code,level,session,email,phone,photo_filename
+CSC/21/0001,Chukwuemeka,Okonkwo,Ifeanyi,2001-03-15,Male,CSC,300,2023/2024,chukwu.okonkwo@school.edu.ng,08012345678,
+CSC/21/0002,Ngozi,Adeyemi,,2002-07-22,Female,CSC,300,2023/2024,ngozi.adeyemi@school.edu.ng,08023456789,
+ICT/22/0001,Babatunde,Ojo,Segun,2001-11-08,Male,ICT,200,2023/2024,babatunde.ojo@school.edu.ng,08034567890,
+EEE/20/0001,Amaka,Nwosu,Chidinma,2000-05-30,Female,EEE,400,2023/2024,amaka.nwosu@school.edu.ng,08045678901,
+BUS/23/0001,Emeka,Ibrahim,,2003-01-19,Male,BUS,100,2023/2024,emeka.ibrahim@school.edu.ng,08056789012,
+ACC/21/0003,Fatima,Bello,Zainab,2001-09-25,Female,ACC,300,2023/2024,fatima.bello@school.edu.ng,08067890123,
+MCB/22/0002,Tunde,Alabi,,2002-04-12,Male,MCB,200,2023/2024,tunde.alabi@school.edu.ng,08078901234,
+ECO/20/0004,Adaeze,Eze,Obioma,2000-12-03,Female,ECO,400,2023/2024,adaeze.eze@school.edu.ng,08089012345,
+MEE/21/0002,Yusuf,Mohammed,Bello,2001-06-17,Male,MEE,300,2023/2024,yusuf.mohammed@school.edu.ng,08090123456,
+PHY/22/0001,Kemi,Olawale,,2002-02-28,Female,PHY,200,2023/2024,kemi.olawale@school.edu.ng,08001234567,
